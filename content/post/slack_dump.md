@@ -1,7 +1,7 @@
 ---
 title: "Slackのメッセージをバックアップ"
 date: 2021-10-02T11:57:00+09:00
-lastmod: 2021-10-02T11:57:00+09:00
+lastmod: 2026-04-18T20:07:00+09:00
 author: "たかめろん"
 images: ["https://res.cloudinary.com/tsukayaku/image/upload/v1632994946/Blog-personal/slack_dump/thumbnail.png"]
 categories: ["ソフトウェア・サービス"]
@@ -9,6 +9,18 @@ tags: []
 archives: ["2021","2021-10"]
 toc: true
 draft: false
+---
+
+2026年4月現在は、こちらのソフトウェアが良さそうに思います。
+Homebrewで簡単にインストールできます。
+安全性についてはご自身でリポジトリの内容を確認してください。
+
+{{< blogcard "https://github.com/rusq/slackdump" >}}
+
+使い方の概略は[こちら](https://github.com/rusq/slackdump/blob/master/doc/README.md)にあります。
+自身のアクセストークンを使うため、パブリックチャンネルに加えて、自分自身が見られるプライベートチャンネルやDMも取得できます。
+また、出力したファイルをSlackのようなUIで見ることができます。
+
 ---
 
 Slackにおける自分が閲覧できる範囲のチャンネルやDMをJSON形式でダウンロードできる、slack-dumpというソフトウェアがあります。
