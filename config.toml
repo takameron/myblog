@@ -1,6 +1,6 @@
 baseURL = "https://www.takameron.info/"
 title = "ぶっち・ブログ"
-languageCode = "ja-JP"
+locale = "ja-JP"
 defaultContentLanguage = "ja"
 hasCJKLanguage = true
 pygmentsUseClasses = true
